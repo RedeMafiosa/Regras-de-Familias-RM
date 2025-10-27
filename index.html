@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regras de Famílias</title>
+<style>
+body {
+  background-color: #111;
+  color: #ddd;
+  font-family: 'Courier New', monospace;
+  line-height: 1.5;
+  padding: 30px;
+  user-select: none; /* impede seleção de texto */
+}
+
+h1 {
+  color: #ff4444;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #ff4444;
+  font-weight: bold;
+  margin-top: 40px;
+  border-bottom: 2px solid #ff4444;
+  padding-bottom: 5px;
+}
+
+strong {
+  color: #ff6666;
+}
+
+.block {
+  background-color: #1a1a1a;
+  border-left: 4px solid #ff3333;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-top: 10px;
+  white-space: pre-wrap;
+  color: #ccc;
+}
+
+ul {
+  list-style: none;
+  padding-left: 15px;
+}
+
+li::before {
+  content: "• ";
+  color: #ff6666;
+}
+
+.observacao {
+  color: #00ff00;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+::selection {
+  background: transparent;
+}
+
+/* Logo maior no canto superior direito */
+.logo-canto-direito {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  width: 120px; /* ajuste o tamanho aqui */
+  height: auto;
+  border-radius: 5px;
+  border: 2px solid #ff3333;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  z-index: 9999;
+}
+</style>
+</head>
+<body>
+
+<h1>Regras de Famílias</h1>
+
+<!-- Logo -->
+<img src="https://i.imgur.com/LwBUbs7.png" alt="Logo Oficial" class="logo-canto-direito">
+
+<h2>1. Distância mínima das sedes</h2>
+<div class="block">
+Descrição: Proibido que sedes (HQs) de famílias estejam a menos de 350 metros de qualquer território.<br>
+Detalhes: Cada família tem direito a uma mudança de respawn por período de renovação. Para definir o local de respawn, use /familia spawn. Se um território for reativado, movido ou por jogabilidade, a sede deve ser relocada. As sedes podem ser em casas de membros ou sedes de organizações cujo líder seja membro da família.<br>
+<strong>Punição:</strong> Determinada pelas normas internas do servidor.<br>
+Observação: Garante que sedes respeitem o espaço dos territórios e a dinâmica do jogo.
+</div>
+
+<h2>2. Invasões entre famílias</h2>
+<div class="block">
+Descrição: Famílias podem realizar invasões em sedes de outras famílias, desde que sigam critérios específicos.<br>
+Detalhes: Ter pelo menos cinco membros, incluindo Fundador ou Sub-dono. Fazer anúncio prévio com /anf. Após eliminar membros da HQ rival, enviar novo /anf e retirar-se imediatamente. Membros que morrerem não podem sair da própria HQ nem retornar à invadida. Intervalo mínimo de 1 hora entre invasões.<br>
+<strong>Punição:</strong> Determinada pelas normas internas do servidor.<br>
+Observação: Garante invasões justas e organizadas, respeitando famílias rivais e a dinâmica do jogo.
+</div>
+
+<h2>3. Sobrenomes em famílias</h2>
+<div class="block">
+Descrição: Proibido convidar para uma família jogadores que não possuam o mesmo sobrenome.<br>
+Detalhes: Em caso de violação, a família poderá sofrer penalidades como a redução no período de validade ou a remoção do ponto de respawn.<br>
+<strong>Punição:</strong> A administração avaliará e aplicará as penalidades conforme a gravidade da infração.<br>
+Observação: Garante a coerência e a identidade visual de cada família dentro do servidor.
+</div>
+
+<h2>4. Negociações e intervenções em sequestros</h2>
+<div class="block">
+Descrição: Famílias com seis ou mais membros online podem negociar sequestros ou intervir em sequestros de membros da própria família.<br>
+Detalhes: A intervenção só será permitida se a família contar com seis ou mais membros online, incluindo o fundador ou sub-dono. A intervenção deve ser organizada e realista, respeitando o RPG. É obrigatório o uso do comando /anf para informar sobre a operação. A família interveniente não pode causar a morte do refém. Tentativas com menos de seis membros ou sem aviso prévio serão infrações.<br>
+<strong>Punição:</strong> As punições serão determinadas de acordo com as normativas internas do servidor, podendo incluir tempo no carandiru ou outras penalidades.<br>
+Observação: Equilibra o sistema de sequestros, permitindo que famílias atuem de forma justa dentro da lógica do servidor.
+</div>
+
+</body>
+</html>
